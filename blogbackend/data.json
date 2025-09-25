@@ -1,0 +1,47 @@
+[
+  {
+    "title": "Getting Started with MERN Stack",
+    "content": "The MERN stack combines MongoDB, Express, React, and Node.js. In this post, we’ll cover the basics of setting up your first MERN project.",
+    "category": "Web Development",
+    "author": "John Doe",
+    "image": "https://picsum.photos/400/200?random=1",
+    "createdAt": "2025-08-23T10:00:00Z",
+    "updatedAt": "2025-08-23T10:00:00Z"
+  },
+  {
+    "title": "Understanding JavaScript Closures",
+    "content": "Closures are a fundamental concept in JavaScript. They allow inner functions to access variables from outer functions even after the outer function has executed.",
+    "category": "JavaScript",
+    "author": "Jane Smith",
+    "image": "https://picsum.photos/400/200?random=2",
+    "createdAt": "2025-08-22T09:30:00Z",
+    "updatedAt": "2025-08-22T09:30:00Z"
+  },
+  {
+    "title": "Top 5 UI/UX Design Principles",
+    "content": "Designing user-friendly interfaces is crucial. In this article, we’ll explore five key design principles every developer should know.",
+    "category": "UI/UX",
+    "author": "Alex Johnson",
+    "image": "https://picsum.photos/400/200?random=3",
+    "createdAt": "2025-08-20T14:15:00Z",
+    "updatedAt": "2025-08-20T14:15:00Z"
+  },
+  {
+    "title": "Deploying Apps on Vercel",
+    "content": "Vercel provides an easy way to deploy full-stack applications. We’ll walk through the process of deploying a React + Express project.",
+    "category": "Deployment",
+    "author": "Emily Brown",
+    "image": "https://picsum.photos/400/200?random=4",
+    "createdAt": "2025-08-19T16:45:00Z",
+    "updatedAt": "2025-08-19T16:45:00Z"
+  },
+  {
+    "title": "Why Learn Data Structures?",
+    "content": "Data structures are the backbone of computer science. From arrays to graphs, mastering them improves problem-solving and coding interview performance.",
+    "category": "Computer Science",
+    "author": "Michael Lee",
+    "image": "https://picsum.photos/400/200?random=5",
+    "createdAt": "2025-08-18T11:20:00Z",
+    "updatedAt": "2025-08-18T11:20:00Z"
+  }
+]
